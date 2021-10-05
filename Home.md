@@ -1,1 +1,1 @@
-Bienvenidos a nuestro Git! Aquí pondremos actualizaciones y cosas que nos parecen interesantes así también como actualizaciones
+Bienvenidos a nuestro GitHub! Aquí pondremos actualizaciones y documentación para avanzar en nuestro proyecto!.
