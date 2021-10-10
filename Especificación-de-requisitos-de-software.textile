@@ -38,23 +38,29 @@ FICHA DEL DOCUMENTO
 
 
 * CONTENIDO
+
 * 1 INTRODUCCIÓN
+
 * 1.1 Propósito
 * 1.2 Alcance
 * 1.3 Personal involucrado
 * 1.4 Definiciones, acrónimos y abreviaturas
 * 1.5 Referencias
 * 1.6 Resumen
+
 * 2 DESCRIPCIÓN GENERAL
+
 * 2.1 Perspectiva del producto
 * 2.3 Características de los usuarios
-* 2.4 Restricciones____________________________________________________________
-*  REQUISITOS ESPECÍFICOS____________________________________________________________
-* 3.2 Product Backlog____________________________________________________________
-* 3.2.1 Product Backlog____________________________________________________________
-* 3.3 Sprints____________________________________________________________
-* 3.3.1 Sprint 1____________________________________________________________
-* 3.3.2 Sprint 2____________________________________________________________
+* 2.4 Restricciones 
+
+*  REQUISITOS ESPECÍFICOS
+
+* 3.2 Product Backlog
+* 3.2.1 Product Backlog
+* 3.3 Sprints
+* 3.3.1 Sprint 1
+* 3.3.2 Sprint 2
 
 ***
 
@@ -73,14 +79,12 @@ Este documento es una Especificación de Requisitos Software (ERS) para Aplicaci
 
  📃 1.1 Propósito 
 
-***
 	El presente documento tiene como propósito la gestión, administración de una actividad o tarea pendiente que permita organizar la vida diaria del usuario de manera más eficiente con el fin de ahorrar tiempo en cada una de sus actividades y mantener un orden que impacte de forma positiva en la vida del usuario.
 
 ***
 
  📃 1.2 Alcance 
 
-***
 		El alcance del proyecto determina usuarios desde 6 años de edad sin límite de edad mayor, con acceso a cualquier computadora, celular o cualquier dispositivo que cuente con acceso a internet.
 El proyecto brinda un sistema a cualquier usuario que acepte los términos y condiciones después del registro.
 
