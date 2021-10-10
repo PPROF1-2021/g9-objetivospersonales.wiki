@@ -2,14 +2,11 @@
 
 
 ***
-
 Especificación de requisitos de software 
 
 Proyecto: Aplicación Digital para administrar objetivos personales
 
 2021
-
-
 
 ***
 
