@@ -70,6 +70,7 @@ Especificación de requisitos de software
 ***
 
  📃 1 Introducción
+
 Este documento es una Especificación de Requisitos Software (ERS) para Aplicación Digital para administrar objetivos personales. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 		El proyecto presentado en el espacio curricular de Prácticas profesionalizantes el día 30 de Agosto del año 2021, se introduce a la institución la idea de un proyecto de administración de objetivos personales.
@@ -215,37 +216,33 @@ Recursos para crear el sitio: GitHub, CodeSambox, Visual Studio Code.
 
  📃 3. Requisitos específicos 
 
-Product Backlog 
+✏️ Product Backlog 
 
 
-Tareas prioritarias
-Programar interacción del formulario login 
-Programar el menú interactivo de la agenda, con los días, fechas, secciones
-Programar y clasificar el tipo de tarea o actividad a realizar
-Tareas no prioritarias
-Testear los ingresos de los formularios
-Añadir personalización de plantillas coloridas para el diseño de la agenda
-Añadir perfil de descripción o foto de perfil
+Backlog / Todas las tareas: Colocaremos todas las tareas asignadas en el tablón de proyectos.
+In Progress: Muestra el estado del progreso de las tareas.
+Test: Son aquellas tareas que están bajo supervisión y que casi están listas para ser lanzadas.
+Closed: Tareas finalizadas, listas para entregar.
 
 ***
 
- 📃 Sprints.
+ 📃 Sprints
+
 Práctica Profesionalízante 
+
 Especificación de requisitos de software 
 
 ***
 
-N° de sprint : 01
-Sprint Backlog:
+✏️ N° de sprint : 01
 
+✏️ Sprint Backlog:
 
-Responsabilidades:
+✏️ Responsabilidades:
 
+✏️ Calendario:
 
-Calendario:
-
-
-Inconvenientes: 
+✏️ Inconvenientes: 
 
 
 ***
