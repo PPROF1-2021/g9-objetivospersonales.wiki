@@ -277,6 +277,20 @@ Brenda Giselle Escobar: Líder del proyecto
 
 ✏️ Inconvenientes: 
 
+* Cumplir con las especificaciones de la IEV de Desarrollo Web
+* Falta de informacion y datos de los miembros para la pestaña "Equipo"
+* vínculos activos se no contrastan con los background.
+* Los colores de las etiquetas se pisan con el fondo.
+* Nuevas implementaciones visuales para el sitio
+* Cierres de etiquetas
+* Problema con el reemplazo y reescritura de algunos archivos
+* Interfaz minimalista
+* Mejorar el responsive design
+* Cajas de Navbar se superponen
+* Personalizar con fuentes de Google
+* Pedir mas datos en formulario de registro.
+* Páginas abren en nuevas pestañas y no deberían
+
 
 ***
 
@@ -323,5 +337,18 @@ Brenda Giselle Escobar: Líder del proyecto
 ✏️ Calendario: Puede verse detalladamente en la sección projects, los dias y fechas de la distribucion de tareas.
 
 ✏️ Inconvenientes: 
+
+Abiertos
+* Implementación de Bases de datos del sitio
+
+Cerrados
+* Implementación JavaScript
+* Implementacion para las tareas en Javascript (prioritaras y no prioritarias)
+* Implementacion de programacion orientada a Objetos con JavaScript
+* Rediseño del logo.
+* Implementación de JavaScript con POO (Rehacer con buenas practicas).
+* Implemetar Bootstrap
+* Agregar favicon
+* implementacion visual del archivo JavaScript para darle estilo a los botones y tareas
 
 ***
