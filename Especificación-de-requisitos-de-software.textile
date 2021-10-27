@@ -229,17 +229,99 @@ Práctica Profesionalízante
 
 Especificación de requisitos de software 
 
+
+
 ***
 
 ✏️ N° de sprint : 01
 
-✏️ Sprint Backlog:
+✏️ Sprint Backlog: 
 
-✏️ Responsabilidades:
+* Añadir JavaScript/PHP/Java o similar para interactuar con el usuario a la hora de asignar tareas en la agenda.
+Backlog / Todas las tareas
+* Añadir JavaScript/PHP/Java o similar para interactuar con el usuario a la hora de asignar tareas en la agenda.
 
-✏️ Calendario:
+In Progress
+* Cumplir con las especificaciones de la IEV de Desarrollo Web.
+* Realizar los primeros commits del sitio, subiendo el sitio previamente realizado a los cambios para comparar lo aprendido.
+
+Test
+* Juan: Investigación para conectar MySQL con el sitio.
+* Brenda: Realizar el seguimiento semanal de los miembros.
+
+Closed
+* Falta de información y datos de los miembros para la pestaña "Equipo".
+* Monica: Pedir más datos en formulario de registro.
+* Juan: Rediseño del logo.
+* Diego: Cajas de Navbar se superponen
+* Monica: Los colores de las etiquetas se pisan con el fondo.
+* Diego: Faltan cierres en algunas etiquetas.
+* Ivan: Cambiar el interfaz UI del sitio
+* Iván: Modificar al nuevo Background para renovar la vista del sitio.
+* Monica: Realizar el commit del sitio en su estado actual antes de los cambios.
+* Juan e Iván: editar el Interfaz minimalista.
+* Monica: Páginas abren en nuevas pestañas y no deberían.
+* Brenda: Realizar video explicativo e introducción de, Git y GitHub para ayudar a los miembros a acelerar el proyecto.
+
+
+✏️ Responsabilidades: 
+
+López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
+Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
+Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
+Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
+Brenda Giselle Escobar: Líder del proyecto
+
+
+✏️ Calendario: Puede verse detalladamente en la sección projects, los dias y fechas de la distribucion de tareas.
 
 ✏️ Inconvenientes: 
 
+
+***
+
+***
+
+✏️ N° de sprint : 02
+
+✏️ Sprint Backlog: 
+
+* Añadir JavaScript/PHP/Java o similar para interactuar con el usuario a la hora de asignar tareas en la agenda.
+
+In Progress
+* Juan: Investigación sobre MySQL y como implementar el sitio
+
+Test
+* Juan: Investigación para conectar MySQL con el sitio.
+* Brenda: Realizar el seguimiento semanal de los miembros.
+
+Closed
+
+* Brenda: Implementación de programación orientada a Objetos con JavaScript
+
+* Brenda: Armado de un archivo general de Bootstrap de ayuda para los miembros del front.
+* Brenda: Implementación del sitio para subir y cargar las tareas
+* Diego: Nuevas implementaciones visuales para el sitio
+* Monica: Implementación de JavaScript en el sitio.
+* Iván: Revisión de UI/UX del sitio, y pasar a Bootstrap las paginas restantes del sitio.
+* Juan: colaborar con pasar el sitio a Bootstrap con Diego y editar el Interfaz minimalista.
+* Diego: Actualizar el sitio (el esqueleto básico) a Bootstrap
+* Ivan: Agregar favicon.
+* Juan: editar el Interfaz minimalista.
+* Iván: Personalizar con fuentes de Google.
+* General: Corregir todos los errores a través del feedback de la institución antes de la entrega de Bootstrap
+
+✏️ Responsabilidades: 
+
+López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
+Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
+Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
+Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
+Brenda Giselle Escobar: Líder del proyecto
+
+
+✏️ Calendario: Puede verse detalladamente en la sección projects, los dias y fechas de la distribucion de tareas.
+
+✏️ Inconvenientes: 
 
 ***
