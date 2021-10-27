@@ -266,11 +266,11 @@ Closed
 
 ✏️ Responsabilidades: 
 
-López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
-Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
-Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
-Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
-Brenda Giselle Escobar: Líder del proyecto
+* López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
+* Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
+* Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
+* Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
+* Brenda Giselle Escobar: Líder del proyecto
 
 
 ✏️ Calendario: Puede verse detalladamente en la sección projects, los dias y fechas de la distribucion de tareas.
@@ -327,11 +327,11 @@ Closed
 
 ✏️ Responsabilidades: 
 
-López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
-Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
-Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
-Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
-Brenda Giselle Escobar: Líder del proyecto
+* López Juan Manuel: Co-Líder del proyecto; Programador Front-End, Maquetador Web Modelo HTML.
+* Monica Antich: Desarrollador Back-End / Cambios de estructura al cuerpo del código.
+* Ivan Massimino: Desarrollador Back-End / Aportes para el diseño del interfaz del sitio
+* Diego Marcel Silva: Asistente líder del proyecto / Aportes y cambios en el proyecto en ambos Interfaces de usuario.
+* Brenda Giselle Escobar: Líder del proyecto
 
 
 ✏️ Calendario: Puede verse detalladamente en la sección projects, los dias y fechas de la distribucion de tareas.
